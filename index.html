@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Nama Kamu</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">PORTFOLIO</div>
+        <div class="nav-menu" id="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About Me</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#album" class="nav-link">Album</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+     <center>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Halo, saya  <span class="highlight">ciyan</span></h1>
+        <p>website keren dengan HTML, CSS, dan JavaScript</p>
+        <a href="#about" class="btn">Tentang Aku</a>
+      </div>
+    </section>
+    </center>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Siapa Aku?</h3>
+          <p>
+            Aku frontend developer yang suka bikin website responsive dan
+            modern. Passionate di web development dan suka eksplorasi teknologi
+            baru.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <h4>5+</h4>
+              <p>Projects</p>
+            </div>
+            <div class="stat">
+              <h4>1+</h4>
+              <p>Tahun Exp</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image">
+          <img src="foto profil.jpeg" alt="Foto Profil" class="profile-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fab fa-html5"></i>
+          <h3>HTML5</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="90%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-css3-alt"></i>
+          <h3>CSS3</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="85%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-js-square"></i>
+          <h3>JavaScript</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="75%"></div>
+          </div>
+        </div>
+       
+        
+    </section>
+
+    <!-- Album Section -->
+    <section id="album" class="section">
+      <h2 class="section-title">Portfolio Album</h2>
+      <div class="album-grid">
+        <div class="album-item">
+          <div class="album-overlay">
+            <h3>Project 1</h3>
+          </div>
+          <img src="foto profil.jpeg" alt="" style="width: 100%;">
+
+        </div>
+        <div class="album-item">
+          <div class="album-overlay">
+            <h3>Project 2</h3>
+          </div>
+          <img src="foto profil.jpeg" alt="" style="width: 100%;">
+
+        </div>
+        <div class="album-item">
+          <div class="album-overlay">
+            <h3>Project 3</h3>
+          </div>
+          <img src="foto profil.jpeg" alt="" style="width: 100%;">
+
+        </div>
+        <div class="album-item">
+          <div class="album-overlay">
+            <h3>Project 4</h3>
+          </div>
+          <img src="foto profil.jpeg" alt="" style="width: 100%;">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Mau Kerja Sama?</h3>
+          <p>Hubungi!</p>
+          <div class="contact-links">
+            <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="#"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Nama" required />
+          <input type="email" placeholder="Email" required />
+          <textarea placeholder="Pesan" required></textarea>
+          <button type="submit" class="btn">Kirim</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
